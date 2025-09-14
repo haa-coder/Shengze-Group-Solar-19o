@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/public",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!api/|.*\\.(css|js|png|jpg|jpeg|gif|svg|pdf|ico|woff|woff2|ttf|eot|webp|mp4|json|xml|txt)).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
